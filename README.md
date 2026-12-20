@@ -1,61 +1,67 @@
-<p align="center"> <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600" alt="StegoCryptX Project Banner" width="100%"> </p>
 
-<h1 align="center"> STEGOCRYPTX </h1>
+<p align="center">
+  <img src="https://cyberhoot.com/wp-content/uploads/2020/03/Steganography-A-New-Cyberattack-Tool-1280x720-1.jpg?w=1600" alt="Project Logo" width="100%">
+</p>
 
-<p align="center"> A Secure Image Steganography and Cryptography System </p>
+<h1 align="center">
+SEGCRYPTX
+</h1>
+
+<p align="center">
+  A Secure Image Steganography and Cryptography System
+</p>
 
 <p align="center">
 
-!Python !Pillow (https://img.shields.io/badge/Pillow-Image_Processing-blue) !Cryptography !Tkinter !Steganography !PyWhatKit !PyAutoGUI !Status (https://img.shields.io/badge/Status-Active-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white) ![Pillow](https://img.shields.io/badge/Pillow-Image_Processing-blue) ![Cryptography](https://img.shields.io/badge/Cryptography-Fernet-orange) ![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green) ![Steganography](https://img.shields.io/badge/Steganography-LSB-purple) ![PyWhatKit](https://img.shields.io/badge/PyWhatKit-WhatsApp-brightgreen) ![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-Automation-red) ![Status](https://img.shields.io/badge/Status-Active-success)
 
 </p>
 
-📚 Table of Contents
+---
 
-- Overview
-- Features
-- Technology Stack
-- System Architecture
-- Working Principle
-- Installation
-- Application Modules
-- Screenshots
-- Security Highlights
-- Roadmap
-- Future Scope
-- Project Structure
+## 📚 Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [System Architecture](#system-architecture)
+- [Installation](#installation)
+- [Supported Operations](#supported-operations)
+- [Screenshots](#screenshots)
+- [Performance Highlights](#performance-highlights)
+- [Security Highlights](#security-highlights)
+- [Roadmap](#roadmap)
+- [Future Scope](#future-scope)
+- [Project Structure](#project-structure)
+
+---
 
 <div id="overview">
 
-📖 Overview
+## 📖 Overview
 
-The StegoCryptX is a Python-based Image Steganography and Cryptography application designed to securely hide confidential text messages inside digital images.
+The **SegcryptX** is a Python-based Image Steganography and Cryptography system designed to securely hide confidential text messages inside digital images.
 
-Using advanced encryption and image processing techniques powered by Python, Cryptography (Fernet), Pillow (PIL), Tkinter, and PyWhatKit, the system encrypts secret messages, embeds encrypted information into PNG images using Least Significant Bit (LSB) steganography, and retrieves the hidden messages through decryption.
+Leveraging **Python 3.10**, **Pillow**, **Cryptography (Fernet)**, **Tkinter**, and **PyWhatKit**, this system encrypts secret messages and embeds the encrypted information into PNG images using **Least Significant Bit (LSB) Steganography**.
 
-The application also integrates WhatsApp image sharing, allowing users to share encoded images with recipients.
+It allows users to retrieve hidden messages, decrypt encrypted content, and share encoded images through WhatsApp. The graphical interface provides a simple and interactive environment for secure message hiding and retrieval.
 
-Applications
-
-- Secure Text Communication
-- Confidential Information Sharing
-- Image-Based Data Hiding
-- Digital Privacy Protection
-- Secure Image Transmission
-- Cryptography and Steganography Learning
+Key applications include **secure communication**, **confidential information sharing**, **digital privacy protection**, and **image-based data hiding**.
 
 </div>
 
+---
+
 <div id="features">
 
-✨ Features
+## ✨ Features
 
-- 🔐 Text Encryption Using Fernet Cryptography
+- 🔐 Secure Text Encryption Using Fernet Cryptography
 - 🖼️ Secret Message Hiding Inside Images
 - 🔍 Hidden Message Extraction
 - 🔓 Encrypted Message Decryption
 - 🎯 Least Significant Bit (LSB) Encoding
-- 🔑 Encryption Key Generation
+- 🔑 Automatic Encryption Key Generation
 - 🪟 Interactive Tkinter GUI
 - 📁 PNG Image Upload and Export
 - 📱 WhatsApp Image Sharing Integration
@@ -63,211 +69,205 @@ Applications
 
 </div>
 
+---
+
 <div id="technology-stack">
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 
-Technology | Purpose
-Python 3.10+ | Core Programming Language
-Pillow (PIL) | Image Processing
-Cryptography | Secure Text Encryption and Decryption
-Fernet | Symmetric Encryption
-Tkinter | Graphical User Interface
-PyWhatKit | WhatsApp Image Sharing
-PyAutoGUI | GUI Automation Support
-OS Module | Operating System Interaction
+| Technology  |         Purpose           |
+|-------------|---------------------------|
+| Python 3.10 | Core Programming Language |
+| Pillow (PIL) | Image Processing |
+| Cryptography | Secure Encryption and Decryption |
+| Fernet      | Symmetric Encryption |
+| Tkinter     | Graphical User Interface |
+| PyWhatKit   | WhatsApp Image Sharing |
+| PyAutoGUI   | GUI Automation |
+| OS Module   | Operating System Interaction |
 
 </div>
+
+---
 
 <div id="system-architecture">
 
-⚙️ System Architecture
+## ⚙️ System Architecture
 
-mermaid
-
+```mermaid
 graph TD
-
-A[User Input Text]
---> B[Fernet Encryption]
-
+A[User Input Text] --> B[Fernet Encryption]
 B --> C[Encrypted Text]
-
 C --> D[Binary Conversion]
-
-D --> E[LSB Steganography]
-
+D --> E[LSB Image Encoding]
 E --> F[PNG Image Generation]
-
 F --> G[Encoded Image Storage]
-
 G --> H[Image Retrieval]
-
 H --> I[LSB Decoding]
-
 I --> J[Encrypted Text Extraction]
-
 J --> K[Fernet Decryption]
-
 K --> L[Original Secret Message]
-
-
-</div>
-
-<div id="working-principle">
-
-🔬 Working Principle
-
-The project utilizes two major security techniques:
-
-1. Cryptographic Encryption
-
-- Accepts confidential text from the user.
-- Generates a Fernet encryption key.
-- Encrypts the original message.
-- Produces encrypted ciphertext.
-- Uses the encryption key to decrypt the retrieved message.
-
-2. Image Steganography
-
-- Converts encrypted text into binary representation.
-- Uses the Least Significant Bit of image red-channel values.
-- Embeds binary information into image pixels.
-- Adds an end delimiter to identify the hidden message.
-- Saves the resulting image in PNG format.
-
-3. Message Extraction
-
-- Opens the previously encoded PNG image.
-- Extracts binary information from pixel values.
-- Identifies the end delimiter.
-- Converts the extracted binary data into encrypted text.
-- Decrypts the ciphertext using the Fernet key.
-
-4. WhatsApp Integration
-
-- Allows users to select an encoded PNG image.
-- Accepts the recipient's WhatsApp number.
-- Uses PyWhatKit to initiate image sharing.
-- Shares the selected image with a caption.
+F --> M[WhatsApp Image Sharing]
+```
 
 </div>
+
+---
 
 <div id="installation">
 
-🚀 Installation
+## 🚀 Installation
 
-Clone Repository
+### Clone Repository
 
-bash
+```bash
+git clone https://github.com/YourUsername/SegcryptX.git
+```
 
-git clone https://github.com/YourUsername/StegoCryptX.git
+### Navigate to Project Directory
 
+```bash
+cd SegcryptX
+```
 
-Navigate to Project Directory
+### Install Dependencies
 
-bash
-
-cd StegoCryptX
-
-
-Install Dependencies
-
-bash
-
+```bash
 pip install -r requirements.txt
+```
 
+### Alternatively, Install Required Libraries
 
-Run Application
+```bash
+pip install Pillow cryptography pywhatkit pyautogui
+```
 
-bash
+### Run Application
 
-python STEGOCRYPTX.py
+```bash
+python SegcryptX.py
+```
 
+### Start Using the Application
+
+1. Click **Encrypt & Hide Text** to enter your confidential message.
+2. Select a PNG image from your computer.
+3. Save the generated encoded image.
+4. Click **Show Encryption Key** and securely save the generated key.
+5. Click **Retrieve & Decrypt Text** to recover the original message.
+6. Use **Share via WhatsApp** to share the encoded image with the recipient.
 
 </div>
 
-<div id="application-modules">
+---
 
-🧩 Application Modules
+<div id="supported-operations">
 
-Module | Functionality
-Encrypt & Hide Text | Encrypts text and embeds it inside an image
-Retrieve & Decrypt Text | Extracts and decrypts hidden messages
-Show Encryption Key | Displays the generated Fernet key
-Share via WhatsApp | Initiates WhatsApp image sharing
-LSB Encoding | Embeds encrypted binary data into image pixels
-LSB Decoding | Extracts hidden binary information from images
+## 🎮 Supported Operations
+
+| Operation | Action / Functionality |
+|---------------------------|------------------------------------------|
+| Text Encryption | Encrypts confidential messages using Fernet |
+| Image Encoding | Hides encrypted text inside PNG images |
+| LSB Encoding | Modifies pixel least significant bits |
+| Message Extraction | Retrieves hidden binary information |
+| Text Decryption | Recovers the original secret message |
+| Key Generation | Generates a Fernet encryption key |
+| WhatsApp Sharing | Shares encoded images through WhatsApp |
 
 </div>
+
+---
 
 <div id="screenshots">
 
-📸 Screenshots
+## 📸 Screenshots
 
-StegoCryptX Main Interface
+### SEGCRYPTX Main Interface
 
-!StegoCryptX Interface
+![SegcryptX Interface](screenshots/main_interface.png)
 
-Encryption and Message Hiding
+---
 
-!Encryption Process
+<div id="performance-highlights">
 
-Message Retrieval and Decryption
+## ⚡ Performance Highlights
 
-!Decryption Process
-
-WhatsApp Image Sharing
-
-!WhatsApp Sharing
+- Secure Fernet-Based Text Encryption
+- Efficient LSB Image Encoding
+- Hidden Message Extraction
+- Authenticated Message Decryption
+- PNG-Based Lossless Image Processing
+- Lightweight and Interactive GUI
+- WhatsApp Image Sharing Integration
+- Simple and User-Friendly Interface
+- No Additional Hardware Required
 
 </div>
+
+---
 
 <div id="security-highlights">
 
-🛡️ Security Highlights
+## 🛡️ Security Highlights
 
-- Fernet Encryption for confidential message protection.
-- LSB Steganography for hiding encrypted information inside images.
-- PNG Image Support for preserving embedded pixel data.
-- Encryption Key Generation for secure message recovery.
-- Dual-Layer Protection through encryption and steganography.
-- Secure Message Extraction and Decryption.
+- Secure Text Encryption Using Fernet Cryptography
+- Confidential Data Hiding Using LSB Steganography
+- PNG Image Support for Preserving Embedded Data
+- Encryption Key Generation for Message Decryption
+- Dual-Layer Protection Through Encryption and Steganography
+- Authenticated Encryption Using Fernet
+- Secure Message Extraction and Recovery
 
-Note: The encryption key is generated at application startup and is not permanently stored. Save the original key securely to decrypt previously encoded messages. Image capacity validation and robust message-length handling are also recommended improvements.
+### Important Security Note
+
+- The Fernet encryption key is generated at application startup.
+- Save the original encryption key securely because a new application session generates a different key.
+- Without the correct encryption key, previously encrypted messages cannot be decrypted.
+- Use PNG images to preserve embedded data without lossy compression.
+- Ensure the selected image has sufficient capacity for the encrypted message.
+- Avoid modifying or compressing encoded images before extraction.
+- The current implementation requires improvements in image-capacity validation and message-length handling.
 
 </div>
+
+---
 
 <div id="roadmap">
 
-🛣️ Roadmap
+## 🛣️ Roadmap
 
-Current Features
+### Current Features
 
-- [x]Fernet Text Encryption
-- [x]LSB Image Steganography
-- [x]Hidden Message Extraction
-- [x]Secret Message Decryption
-- [x]Encryption Key Display
-- [x]Tkinter GUI
-- [x]PNG Image Support
-- [x]WhatsApp Image Sharing
+- [x] Fernet Text Encryption
+- [x] LSB Image Steganography
+- [x] Hidden Message Extraction
+- [x] Secret Message Decryption
+- [x] Encryption Key Display
+- [x] Tkinter GUI
+- [x] PNG Image Support
+- [x] WhatsApp Image Sharing
 
-Upcoming Features
+### Upcoming Features
 
-- [ ]Automatic Encryption Key Storage
-- [ ]Image Capacity Validation
-- [ ]Password-Based Key Management
-- [ ]Support for Multiple Image Formats
-- [ ]Drag-and-Drop Image Upload
-- [ ]Batch Image Encoding
-- [ ]Improved Error Handling
-- [ ]Enhanced GUI Design
+- [ ] Automatic Encryption Key Storage
+- [ ] Image Capacity Validation
+- [ ] Password-Based Key Management
+- [ ] Support for Multiple Image Formats
+- [ ] Drag-and-Drop Image Upload
+- [ ] Batch Image Encoding
+- [ ] Improved Error Handling
+- [ ] Enhanced GUI Design
+- [ ] Advanced Image Steganography
+- [ ] Secure Cloud-Based Image Sharing
 
 </div>
 
+---
+
 <div id="future-scope">
 
-🚀 Future Scope
+## 🚀 Future Scope
 
 The project can be extended into advanced secure communication applications such as:
 
@@ -278,17 +278,20 @@ The project can be extended into advanced secure communication applications such
 - QR Code-Based Key Exchange
 - Password-Protected Message Retrieval
 - Multiple File Format Support
+- AI-Based Steganography Applications
 - Secure Digital Communication Platforms
+- Advanced Encryption Key Management
 
 </div>
 
+---
+
 <div id="project-structure">
 
-📂 Project Structure
+## 📂 Project Structure
 
-text
-
-StegoCryptX/
+```text
+SegcryptX/
 │
 ├── screenshots/
 │   ├── main_interface.png
@@ -296,14 +299,21 @@ StegoCryptX/
 │   ├── decryption.png
 │   └── whatsapp_sharing.png
 │
-├── STEGOCRYPTX.py
+├── SegcryptX.py
 │
 ├── requirements.txt
+│
 └── README.md
-
+```
 
 </div>
 
-<p align="center"> ⭐ If you found this project useful, consider giving it a star! </p>
+---
 
-<p align="center"> 🔐 Secure Your Messages. Hide Your Information. Share With Confidence. </p>
+<p align="center">
+⭐ If you found this project useful, consider giving it a star!
+</p>
+
+<p align="center">
+🔐 Secure Your Messages. Hide Your Information. Share With Confidence.
+</p>
